@@ -1,0 +1,34 @@
+{
+  "workflows": {
+    "v7wVksu9J9G65q8j": {
+      "lastSyncedHash": "aae0bb3bf86a39469afb0cd3e8905da7a7d5e0f24d776fb63621fa2cc444745c",
+      "lastSyncedAt": "2026-05-23T04:21:59.838Z",
+      "filename": "cecani-env.workflow.ts"
+    },
+    "pi4v4MMdSJGau9Cz": {
+      "lastSyncedHash": "1e64bd1751bd93d80d2e67f240afba67befadb369ecf22484495d67faecb4db7",
+      "lastSyncedAt": "2026-05-21T18:50:23.631Z",
+      "filename": "cecani-chatbot-receptor.workflow.ts"
+    },
+    "tHomQgxCJvl5D8G2": {
+      "lastSyncedHash": "3d24eae80b2aa4d05ff81a4ab36722411d510e108be11ec7fef25e4e78a4e72f",
+      "lastSyncedAt": "2026-05-21T18:50:29.062Z",
+      "filename": "cecani-formulario-webhook.workflow.ts"
+    },
+    "6g8A80E52g5oHHPS": {
+      "lastSyncedHash": "5e7db96a1bf0446b3eab4cbb989d89e0a74c28ddbd9c27e58a8d06b1335f01b3",
+      "lastSyncedAt": "2026-05-21T18:50:34.485Z",
+      "filename": "cecani-consulta-cliente.workflow.ts"
+    },
+    "qAhO5vMpnwPvYxt6": {
+      "lastSyncedHash": "d2883ffd1494cbb3f9f3f0e7857e11e821e0f163bb2ccdcf621c39a5bb7fc219",
+      "lastSyncedAt": "2026-05-23T04:21:00.567Z",
+      "filename": "cecani-captura-leads-getresponse.workflow.ts"
+    },
+    "PqbRZ5pP7ya4WW1l": {
+      "lastSyncedHash": "af46d1947d2b8df7ae04fff4924d3cf479248439fce5b249ae47f1ae824ade8d",
+      "lastSyncedAt": "2026-05-23T04:21:00.457Z",
+      "filename": "cecani-gestion-clientes-cursos.workflow.ts"
+    }
+  }
+}
